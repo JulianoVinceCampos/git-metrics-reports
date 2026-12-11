@@ -1,0 +1,58 @@
+[
+  {
+    "sha": "eb633b3fc554ae3f6ac47401847c15c3dff13448",
+    "date": "2026-12-04T00:13:22Z",
+    "author": "JulianoVinceCampos",
+    "message": "Add a 3D sign-in with demo personas and Giga, the 3D guide",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/eb633b3fc554ae3f6ac47401847c15c3dff13448"
+  },
+  {
+    "sha": "ac494a5cd65a39776540e3aa5764a971bb27123e",
+    "date": "2026-12-03T16:22:18Z",
+    "author": "JulianoVinceCampos",
+    "message": "Log the chart job in to GHCR for cosign",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/ac494a5cd65a39776540e3aa5764a971bb27123e"
+  },
+  {
+    "sha": "c6eb1b0e3986402e7b9c3586972a086349047fce",
+    "date": "2026-12-03T16:09:58Z",
+    "author": "JulianoVinceCampos",
+    "message": "Give the console a purpose and make it live",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/c6eb1b0e3986402e7b9c3586972a086349047fce"
+  },
+  {
+    "sha": "1e8ce77f8af9763e4cc59960dead76f6f0367679",
+    "date": "2026-12-03T14:18:57Z",
+    "author": "JulianoVinceCampos",
+    "message": "Redesign the demo console as an operations system",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/1e8ce77f8af9763e4cc59960dead76f6f0367679"
+  },
+  {
+    "sha": "a273d4c6de5abe52299d4468aa81366fd93be8d3",
+    "date": "2026-12-03T13:34:11Z",
+    "author": "JulianoVinceCampos",
+    "message": "Pass the Trivy IaC gate; move CodeQL to v4",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/a273d4c6de5abe52299d4468aa81366fd93be8d3"
+  },
+  {
+    "sha": "2cf3c83a798a9cf1368721d1585bf10744134489",
+    "date": "2026-12-03T13:27:40Z",
+    "author": "JulianoVinceCampos",
+    "message": "Fix CI: lint, import cycle, scanners and chart check",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/2cf3c83a798a9cf1368721d1585bf10744134489"
+  },
+  {
+    "sha": "8ebd06eeb7eac85e715ae3e6620ef5081dfd22d3",
+    "date": "2026-12-03T12:32:37Z",
+    "author": "JulianoVinceCampos",
+    "message": "Point repository links and image names at JulianoVinceCampos",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/8ebd06eeb7eac85e715ae3e6620ef5081dfd22d3"
+  },
+  {
+    "sha": "235753aef9e6d22842b445505a0eb5f125b63f33",
+    "date": "2026-12-03T12:29:06Z",
+    "author": "JulianoVinceCampos",
+    "message": "OCS SRE Platform: online charging, Diameter and SRE lab",
+    "html_url": "https://github.com/JulianoVinceCampos/ocs-sre-platform/commit/235753aef9e6d22842b445505a0eb5f125b63f33"
+  }
+]
