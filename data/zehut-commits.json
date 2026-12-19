@@ -1,0 +1,30 @@
+[
+  {
+    "sha": "20050cad4473518ae354732a9ae906acb0a93a7e",
+    "date": "2026-12-03T20:39:25Z",
+    "author": "JulianoVinceCampos",
+    "message": "Empresa maior e cenário inicial com trabalho em andamento",
+    "html_url": "https://github.com/JulianoVinceCampos/zehut/commit/20050cad4473518ae354732a9ae906acb0a93a7e"
+  },
+  {
+    "sha": "770a41db78c50c19283d1422cbfe74ceece0e40f",
+    "date": "2026-12-03T19:43:46Z",
+    "author": "JulianoVinceCampos",
+    "message": "Login em 3D e o Zé, instrutor animado com tours e balões de dica",
+    "html_url": "https://github.com/JulianoVinceCampos/zehut/commit/770a41db78c50c19283d1422cbfe74ceece0e40f"
+  },
+  {
+    "sha": "e400ee9d53bfa8307bf4de85352b75196e7e2ce1",
+    "date": "2026-12-03T16:58:51Z",
+    "author": "JulianoVinceCampos",
+    "message": "Corrige o CI: import dos testes e libzstd da imagem base",
+    "html_url": "https://github.com/JulianoVinceCampos/zehut/commit/e400ee9d53bfa8307bf4de85352b75196e7e2ce1"
+  },
+  {
+    "sha": "33762f18c64536a7f7f98e085872bcf04c6befff",
+    "date": "2026-12-03T16:51:51Z",
+    "author": "JulianoVinceCampos",
+    "message": "zehut: IAM, IGA e PAM de ponta a ponta com Cedar, em tempo real",
+    "html_url": "https://github.com/JulianoVinceCampos/zehut/commit/33762f18c64536a7f7f98e085872bcf04c6befff"
+  }
+]
