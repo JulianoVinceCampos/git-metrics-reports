@@ -1,0 +1,23 @@
+[
+  {
+    "sha": "407225f06aa05b5cd5e9f340d28a0d9fe3ffdf05",
+    "date": "2026-12-25T21:49:46Z",
+    "author": "Juliano Vince De Campos",
+    "message": "Destaca a demonstração pública e o download da CLI no README",
+    "html_url": "https://github.com/JulianoVinceCampos/certinel/commit/407225f06aa05b5cd5e9f340d28a0d9fe3ffdf05"
+  },
+  {
+    "sha": "d9c15c8cb621e0a16077261e6c16d10d6d68c170",
+    "date": "2026-12-25T21:43:35Z",
+    "author": "Juliano Vince De Campos",
+    "message": "Publica o Certinel: CLI de certificados e laboratório X.509",
+    "html_url": "https://github.com/JulianoVinceCampos/certinel/commit/d9c15c8cb621e0a16077261e6c16d10d6d68c170"
+  },
+  {
+    "sha": "d53a9229412d139f19cabe5fff72408beca39edb",
+    "date": "2026-12-25T21:43:05Z",
+    "author": "Juliano Vince De Campos",
+    "message": "Initial commit",
+    "html_url": "https://github.com/JulianoVinceCampos/certinel/commit/d53a9229412d139f19cabe5fff72408beca39edb"
+  }
+]
